@@ -1,0 +1,25 @@
+appId: com.qazandoqafood
+---
+- launchApp:
+    clearState: true
+- tapOn: E-mail
+- inputText: 'teste@teste.com'
+- tapOn: Senha
+- inputText: '123456'
+- hideKeyboard
+- tapOn: login-button
+- assertVisible: Pastelaria da Maria
+- tapOn: Selecione seu endereço...
+- tapOn: PERMITIR
+- tapOn: Pastelaria da Maria
+- tapOn: Pastel de carne
+- tapOn: open-cart-button
+- tapOn: confirm-order-button
+- scroll 
+- tapOn: Dinheiro
+- tapOn: do-order-button
+- assertVisible: Previsão de entrega
+- assertVisible: 
+    text: Pedido realizado
+    label: "Verificar se o texto 'Pedido realizado' está sendo apresentado"
+
